@@ -294,7 +294,7 @@ O usuário deve estar cadastrado no sistema
         Fluxo de exceção
     </td>
      <td width="800" >
-1e1.1. Caso o usuário não tenha sido cadastrado no sistema, será exibido um erro do tipo NotFound
+1e1.1. Caso o usuário não tenha sido cadastrado no sistema, será exibido um erro do tipo NotFound <br>
 1e2.1. Caso o username ou senha não respeitem as expressões regulares, será lançado um erro de credenciais inválidas
 </td>
   </tr>
@@ -350,7 +350,7 @@ Deve haver ao menos um elevador registrado
 1. O usuário de controle deve selecionar uma unidade e acessar a janela de definição de limite de carga de elevadores <br>
 2. O usuário de controle irá definir um valor que será o novo limite <br>
 3. O usuário de controle irá selecionar todos os elevadores que irão receber esse limite dentro de uma unidade específica <br>
-4. O usuário de controle irá concluir o processo e valor será atualizado 
+4. O usuário de controle irá concluir o processo e o valor será atualizado 
    </td>
 </tr>
 <tr>

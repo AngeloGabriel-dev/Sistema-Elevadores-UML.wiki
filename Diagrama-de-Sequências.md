@@ -3,3 +3,6 @@
 
 # UC-02
 ![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/main/DSUC02.drawio.png)
+
+# UC-03
+![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/main/DSUC03.drawio.png)

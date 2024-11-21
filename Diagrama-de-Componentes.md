@@ -1,0 +1,1 @@
+![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/6e547a43a2e68bfd6e817babc5c7b89ea441a6db/componente-elevador-hd.png)

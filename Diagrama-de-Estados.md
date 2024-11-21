@@ -6,3 +6,6 @@
 
 # UsuarioControle
 ![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/main/estadosUsuarioControle.drawio.png)
+
+# UsuarioMaster
+![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/main/estadosUsuarioMaster.drawio.png)

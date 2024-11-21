@@ -3,3 +3,6 @@
 
 # Camera
 ![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/main/estadosCamera.drawio.png)
+
+# UsuarioControle
+![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/main/estadosUsuarioControle.drawio.png)

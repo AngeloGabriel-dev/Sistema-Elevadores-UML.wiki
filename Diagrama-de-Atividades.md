@@ -5,4 +5,4 @@
 ![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/main/atividadeGerenciamentoUC.drawio.png)
 
 # Funções do usuário master
-![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/main/atividadeFuncionamentoUM.drawio.png)
+![](https://github.com/AngeloGabriel-dev/Sistema-Elevadores-UML/blob/main/atividadeFuncoesUM.drawio.png)

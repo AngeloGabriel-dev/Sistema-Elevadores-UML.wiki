@@ -28,3 +28,4 @@
 * O elevador de estar integrado a todos os sistemas de emergência.
 * O elevador deve possuir um detector de carga.
 * Cada elevador deve possuir um sistema de som.
+* O sistema será desenvolvido em C e terá um banco de dados mySql
